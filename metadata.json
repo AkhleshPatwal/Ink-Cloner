@@ -1,0 +1,6 @@
+{
+  "name": "InkClone Notes",
+  "description": "Convert uploaded PDFs into realistic, student-style handwritten notes matching your handwriting style, complete with black-ink headings, blue-ink body text, hand-drawn diagrams, and notebook paper textures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
